@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function() {
+        try {
+          if (sessionStorage.getItem('hasLoaded')) {
+            document.documentElement.classList.add('is-bootstrap-skipped');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.typekit.net/jcb3dxw.css">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KAI YAMAMOTO | PORTFOLIO</title>
+    <meta name="description" content="KAI YAMAMOTO のポートフォリオサイトです。作品、スキル、写真、連絡先をまとめて紹介しています。" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Cpath d='M18 18h8v28h-8zM26 31l14-13h10L36 31l15 15H40L26 34z' fill='%23fff'/%3E%3C/svg%3E" />
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='36' fill='%23000'/%3E%3Cpath d='M50 50h22v80H50zM72 86l40-36h28l-42 38 42 42h-28L72 100z' fill='%23fff'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
