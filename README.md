@@ -1,74 +1,27 @@
-# React + TypeScript + Vite
+# KAI YAMAMOTO | Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+https://new-portfolio-bice-delta.vercel.app/
 
-Currently, two official plugins are available:
+課題をきっかけに作った、制作物や写真をまとめた個人サイトです。自分の好きなモノトーンを基調に、文字の配置やスクロールに合わせた動きを作り込みました。
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## サイトの内容
 
-## React Compiler
+- **Profile** — 自己紹介
+- **Works** — 日記アプリ「Mini Diary」と、このサイトの制作紹介
+- **Skills** — これまでの制作で使った技術
+- **Photos** — 写真ギャラリー
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+表示は日本語と英語、ライトテーマとダークテーマを切り替えられます。Worksに載せたこのサイトのスクリーンショットも、選んだテーマに合わせて切り替わります。
 
-## Expanding the ESLint configuration
+最初に開いたときはローディングアニメーションが流れます。同じタブでもう一度開いたときは、すぐに作品を見返せるように演出をスキップします。
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 使用技術
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+React / TypeScript / Vite / Tailwind CSS / GSAP / Lottie
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## ローカルでの起動
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```sh
+npm install
+npm run dev
 ```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-# new-portfolio
